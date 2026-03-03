@@ -1,0 +1,1 @@
+java.util.Scanner input = new java.util.Scanner(System.in);
